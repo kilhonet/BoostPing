@@ -24,8 +24,9 @@ BoostPing modifie cinq de ces paramètres pour les adapter au jeu. Appuyez sur *
 - **Trouve automatiquement le réseau utilisé** — Choisit l'adaptateur réellement connecté à internet et affiche son nom et son IP en bas de la fenêtre. Les adaptateurs réseau virtuels sont ignorés.
 - **Cinq éléments, appliqués à votre choix** — ACK immédiat, Aucun délai ACK, Désactiver l'algorithme de Nagle, Lever la limitation réseau, Priorité aux jeux.
 - **Restauration exacte** — Mémorise les valeurs d'avant le boost et les remet quand vous le coupez. Les paramètres qui n'existaient pas sont supprimés, et les valeurs que vous aviez modifiées vous-même reviennent à ces valeurs.
+- **Appliqué tout de suite, sans redémarrer** — Coupe et rétablit brièvement la connexion réseau pour appliquer les paramètres immédiatement. Il en va de même à la désactivation.
 - **Reste actif après fermeture** — Les paramètres sont appliqués à Windows : l'effet continue après la fermeture de la fenêtre ou un redémarrage. Relancé, il affiche l'état appliqué tel quel.
-- **9 langues** — Coréen · Anglais · Japonais · Chinois · Russe · Italien · Français · Arabe · Espagnol. Suit la langue d'affichage de Windows.
+- **9 langues** — Coréen · Anglais · Japonais · Chinois · Russe · Italien · Français · Arabe · Espagnol. Suit le format régional de Windows.
 
 ## Téléchargement / Installation
 
@@ -62,13 +63,13 @@ La version installée se lance dès la fin de l'installation. Pour la version po
 
 **Écran TUNING** — Cliquez sur un élément pour l'activer ou le désactiver. Les changements sont enregistrés immédiatement.
 
-| Élément | Effet |
-|---|---|
-| **ACK immédiat** | Envoie les accusés de réception sans les regrouper |
-| **Aucun délai ACK** | Met le minuteur d'accusé différé à 0 |
-| **Désactiver l'algorithme de Nagle** | Envoie les petits paquets sans les regrouper |
-| **Lever la limitation réseau** | Lève la limite de transfert pendant la lecture multimédia |
-| **Priorité aux jeux** | Ne réserve plus de temps CPU aux tâches de fond |
+| Élément | Effet | S'applique à |
+|---|---|---|
+| **ACK immédiat** | Envoie les accusés de réception sans les regrouper | Le réseau utilisé |
+| **Aucun délai ACK** | Met le minuteur d'accusé différé à 0 | Le réseau utilisé |
+| **Désactiver l'algorithme de Nagle** | Envoie les petits paquets sans les regrouper | Tout Windows |
+| **Lever la limitation réseau** | Lève la limite de transfert pendant la lecture multimédia | Tout Windows |
+| **Priorité aux jeux** | Ne réserve plus de temps CPU aux tâches de fond | Tout Windows |
 
 ### Situations courantes
 
@@ -114,7 +115,7 @@ Se modifie dans l'écran TUNING et s'enregistre immédiatement. Les réglages so
 | Lever la limitation réseau | Activé |
 | Priorité aux jeux | Activé |
 
-La langue de l'interface suit la langue d'affichage de Windows (coréen · anglais · japonais · chinois · russe · italien · français · arabe · espagnol ; anglais sinon). L'arabe s'affiche de droite à gauche.
+La langue de l'interface suit le format régional de Windows (coréen · anglais · japonais · chinois · russe · italien · français · arabe · espagnol ; anglais sinon). L'arabe s'affiche de droite à gauche.
 
 ## Configuration requise
 

@@ -24,8 +24,9 @@ BoostPing cambia cinco de estos ajustes para adaptarlos a los juegos. Pulse **In
 - **Detecta automáticamente la red en uso** — Elige el adaptador realmente conectado a internet y muestra su nombre e IP en la parte inferior de la ventana. Los adaptadores de red virtuales se omiten.
 - **Cinco elementos, aplicados a su elección** — ACK inmediato, Sin retraso de ACK, Desactivar el algoritmo de Nagle, Quitar limitación de red, Prioridad a los juegos.
 - **Restauración exacta** — Recuerda los valores de antes del boost y los devuelve al apagarlo. Los ajustes que no existían se eliminan, y los valores que usted había cambiado vuelven a esos valores.
+- **Se aplica al instante, sin reiniciar** — Desconecta y vuelve a conectar la red un momento para aplicar los ajustes en el acto. Al apagarlo ocurre lo mismo.
 - **Sigue activo aunque lo cierre** — Los ajustes se aplican a Windows, así que el efecto continúa tras cerrar la ventana o reiniciar. Al volver a abrirlo, muestra el estado aplicado tal cual.
-- **9 idiomas** — Coreano · Inglés · Japonés · Chino · Ruso · Italiano · Francés · Árabe · Español. Sigue el idioma de visualización de Windows.
+- **9 idiomas** — Coreano · Inglés · Japonés · Chino · Ruso · Italiano · Francés · Árabe · Español. Sigue el formato regional de Windows.
 
 ## Descarga / Instalación
 
@@ -62,13 +63,13 @@ La versión instalable se inicia en cuanto termina la instalación. Para la vers
 
 **Pantalla TUNING** — Pulse un elemento para activarlo o desactivarlo. Los cambios se guardan al instante.
 
-| Elemento | Qué hace |
-|---|---|
-| **ACK inmediato** | Envía las confirmaciones al instante sin agruparlas |
-| **Sin retraso de ACK** | Pone a 0 el temporizador de confirmación diferida |
-| **Desactivar el algoritmo de Nagle** | Envía los paquetes pequeños al instante sin agruparlos |
-| **Quitar limitación de red** | Quita el límite de transferencia durante la reproducción |
-| **Prioridad a los juegos** | Deja de reservar CPU para tareas en segundo plano |
+| Elemento | Qué hace | Se aplica a |
+|---|---|---|
+| **ACK inmediato** | Envía las confirmaciones al instante sin agruparlas | La red en uso |
+| **Sin retraso de ACK** | Pone a 0 el temporizador de confirmación diferida | La red en uso |
+| **Desactivar el algoritmo de Nagle** | Envía los paquetes pequeños al instante sin agruparlos | Todo Windows |
+| **Quitar limitación de red** | Quita el límite de transferencia durante la reproducción | Todo Windows |
+| **Prioridad a los juegos** | Deja de reservar CPU para tareas en segundo plano | Todo Windows |
 
 ### Situaciones habituales
 
@@ -114,7 +115,7 @@ Se cambia en la pantalla TUNING y se guarda al instante. Los ajustes se conserva
 | Quitar limitación de red | Activado |
 | Prioridad a los juegos | Activado |
 
-El idioma de la interfaz sigue el idioma de visualización de Windows (coreano · inglés · japonés · chino · ruso · italiano · francés · árabe · español; inglés en los demás casos). El árabe se muestra de derecha a izquierda.
+El idioma de la interfaz sigue el formato regional de Windows (coreano · inglés · japonés · chino · ruso · italiano · francés · árabe · español; inglés en los demás casos). El árabe se muestra de derecha a izquierda.
 
 ## Requisitos
 

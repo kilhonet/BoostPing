@@ -24,8 +24,9 @@ BoostPing changes five of these settings to suit games. Press **Start Boost** an
 - **Finds your active network automatically** — Picks the adapter actually connected to the internet and shows its name and IP at the bottom of the window. Virtual network adapters are skipped.
 - **Five items, applied as you choose** — Instant ACK, No ACK Delay, Disable Nagle's Algorithm, Remove Network Throttling, Prioritize Games.
 - **Exact restore** — Remembers the values from before the boost and puts them back when you turn it off. Settings that didn't exist are removed, and values you had changed yourself return to those values.
+- **Applies right away, no reboot** — Briefly disconnects and reconnects the network to apply the settings at once. Turning it off works the same way.
 - **Stays on after you close it** — The settings are applied to Windows, so the effect continues after you close the window or reboot. Run it again and it shows the applied state as it is.
-- **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Arabic · Spanish. Follows the Windows display language.
+- **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Arabic · Spanish. Follows the Windows regional format.
 
 ## Download / Installation
 
@@ -62,13 +63,13 @@ The installer starts BoostPing right after installation finishes. For the portab
 
 **TUNING screen** — Click an item to turn it on or off. Changes are saved immediately.
 
-| Item | What it does |
-|---|---|
-| **Instant ACK** | Sends acknowledgements right away instead of batching them |
-| **No ACK Delay** | Sets the delayed-ACK timer to 0 |
-| **Disable Nagle's Algorithm** | Sends small packets immediately without bundling |
-| **Remove Network Throttling** | Lifts the transfer limit applied during media playback |
-| **Prioritize Games** | Stops reserving CPU time for background tasks |
+| Item | What it does | Applies to |
+|---|---|---|
+| **Instant ACK** | Sends acknowledgements right away instead of batching them | The network in use |
+| **No ACK Delay** | Sets the delayed-ACK timer to 0 | The network in use |
+| **Disable Nagle's Algorithm** | Sends small packets immediately without bundling | All of Windows |
+| **Remove Network Throttling** | Lifts the transfer limit applied during media playback | All of Windows |
+| **Prioritize Games** | Stops reserving CPU time for background tasks | All of Windows |
 
 ### Tips for common situations
 
@@ -114,7 +115,7 @@ Changed on the TUNING screen and saved immediately. Settings are kept across upd
 | Remove Network Throttling | On |
 | Prioritize Games | On |
 
-The interface language follows the Windows display language (Korean · English · Japanese · Chinese · Russian · Italian · French · Arabic · Spanish; English otherwise). Arabic is displayed right to left.
+The interface language follows the Windows regional format (Korean · English · Japanese · Chinese · Russian · Italian · French · Arabic · Spanish; English otherwise). Arabic is displayed right to left.
 
 ## Requirements
 

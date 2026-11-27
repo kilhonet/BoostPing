@@ -26,8 +26,9 @@ O BoostPing altera cinco dessas configurações para deixá-las adequadas a jogo
 - **Encontra automaticamente a rede em uso** — Escolhe o adaptador realmente conectado à internet e mostra o nome e o IP dele na parte de baixo da janela. Adaptadores de rede virtuais são ignorados.
 - **Cinco itens, aplicados como você escolher** — Instant ACK, No ACK Delay, Disable Nagle's Algorithm, Remove Network Throttling, Prioritize Games.
 - **Restauração exata** — Memoriza os valores de antes do boost e os devolve quando você o desliga. Configurações que não existiam são removidas, e valores que você mesmo tinha alterado voltam a esses valores.
+- **Aplica na hora, sem reiniciar** — Desconecta e reconecta a rede por um instante para aplicar as configurações na hora. Ao desligar, funciona do mesmo jeito.
 - **Continua valendo depois de fechar** — As configurações são aplicadas ao Windows, então o efeito continua depois de fechar a janela ou reiniciar. Ao abrir de novo, ele mostra o estado aplicado como está.
-- **9 idiomas na interface** — Coreano · Inglês · Japonês · Chinês · Russo · Italiano · Francês · Árabe · Espanhol. Segue o idioma de exibição do Windows.
+- **9 idiomas na interface** — Coreano · Inglês · Japonês · Chinês · Russo · Italiano · Francês · Árabe · Espanhol. Segue o formato regional do Windows.
 
 ## Download / Instalação
 
@@ -64,13 +65,13 @@ A versão instalada abre assim que a instalação termina. Na versão portátil,
 
 **Tela TUNING** — Clique em um item para ligá-lo ou desligá-lo. As mudanças são salvas na hora.
 
-| Item | O que faz |
-|---|---|
-| **Instant ACK** | Envia as confirmações na hora, sem agrupá-las |
-| **No ACK Delay** | Zera o temporizador de confirmação atrasada |
-| **Disable Nagle's Algorithm** | Envia pacotes pequenos na hora, sem juntá-los |
-| **Remove Network Throttling** | Remove o limite de transferência aplicado durante a reprodução de mídia |
-| **Prioritize Games** | Deixa de reservar tempo de CPU para tarefas em segundo plano |
+| Item | O que faz | Aplica-se a |
+|---|---|---|
+| **Instant ACK** | Envia as confirmações na hora, sem agrupá-las | A rede em uso |
+| **No ACK Delay** | Zera o temporizador de confirmação atrasada | A rede em uso |
+| **Disable Nagle's Algorithm** | Envia pacotes pequenos na hora, sem juntá-los | Todo o Windows |
+| **Remove Network Throttling** | Remove o limite de transferência aplicado durante a reprodução de mídia | Todo o Windows |
+| **Prioritize Games** | Deixa de reservar tempo de CPU para tarefas em segundo plano | Todo o Windows |
 
 ### Situações comuns
 
@@ -116,7 +117,7 @@ Alterada na tela TUNING e salva na hora. As configurações são mantidas nas at
 | Remove Network Throttling | Ligado |
 | Prioritize Games | Ligado |
 
-O idioma da interface segue o idioma de exibição do Windows (coreano · inglês · japonês · chinês · russo · italiano · francês · árabe · espanhol; inglês nos demais casos, inclusive português). O árabe é exibido da direita para a esquerda.
+O idioma da interface segue o formato regional do Windows (coreano · inglês · japonês · chinês · russo · italiano · francês · árabe · espanhol; inglês nos demais casos, inclusive português). O árabe é exibido da direita para a esquerda.
 
 ## Requisitos
 
